@@ -50,22 +50,11 @@ Copy `skills/ai-storyboard-creator/` into `~/.gemini/config/skills/`, `~/.claude
 
 1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-storyboard-creator/SKILL.md` and bilingual templates in `skills/ai-storyboard-creator/references/templates.md`.
 2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
-3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
 
 ### Sample Prompts / Câu lệnh mẫu
 - *"When turning a written script, voiceover, or scene outline into a shootable shot list and visual storyboard"*
 - *"When planning camera framing, lens choices, and movement to match emotional beats"*
 - *"When generating consistent frame-by-frame image prompts for AI storyboard visualization"*
-
-## Multi-Language CLI Runners (`scripts/`)
-
-| Language | File | Sample Commands |
-| :--- | :--- | :--- |
-| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
-| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
-| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
-| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
-| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
 
 ---
 
