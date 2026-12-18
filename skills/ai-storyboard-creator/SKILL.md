@@ -1,14 +1,7 @@
 ---
 name: ai-storyboard-creator
-description: "Translate scripts into shot-by-shot visual storyboards with camera angles, lenses, and motion cues. Chuyển kịch bản thành bảng phân cảnh chi tiết kèm góc máy, tiêu cự và chuyển động."
-metadata:
-  title: "AI Storyboard Creator"
-  group: "Global Bilingual"
-  target_users: "Directors, Video Creators / Đạo diễn, Nhà sáng tạo video"
-  menu_categories:
-    - "Video & Audio"
-    - "Design"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Storyboard Creator: Translate scripts into shot-by-shot visual storyboards with camera angles, lenses, and motion cues. Chuyển kịch bản thành bảng phân cảnh chi tiết kèm góc máy, tiêu cự và chuyển động.
 ---
 
 # AI Storyboard Creator
