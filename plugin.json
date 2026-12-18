@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-storyboard-creator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Translate scripts into shot-by-shot visual storyboards with camera angles, lenses, and motion cues. Chuyển kịch bản thành bảng phân cảnh chi tiết kèm góc máy, tiêu cự và chuyển động. Target: Directors, Video Creators / Đạo diễn, Nhà sáng tạo video.",
+  "description": "Translate scripts into shot-by-shot visual storyboards with camera angles, lenses, and motion cues | Chuyển kịch bản thành bảng phân cảnh chi tiết kèm góc máy, tiêu cự và chuyển động",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "When turning a written script, voiceover, or scene outline into a shootable shot list and visual storyboard",
